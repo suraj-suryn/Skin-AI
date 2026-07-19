@@ -1,0 +1,63 @@
+{
+    "classes": [
+        {
+            "id": 0,
+            "code": "akiec",
+            "name": "Actinic Keratosis",
+            "description": "Rough, scaly patches caused by years of sun exposure. Pre-cancerous condition.",
+            "risk_level": "medium",
+            "advice": "Should be monitored by a dermatologist. May need treatment to prevent progression to cancer."
+        },
+        {
+            "id": 1,
+            "code": "bcc",
+            "name": "Basal Cell Carcinoma",
+            "description": "Most common type of skin cancer. Usually appears as a pearly or waxy bump.",
+            "risk_level": "high",
+            "advice": "Consult a dermatologist immediately. Usually treatable when caught early."
+        },
+        {
+            "id": 2,
+            "code": "bkl",
+            "name": "Benign Keratosis",
+            "description": "Non-cancerous skin growths. Includes seborrheic keratosis and solar lentigo.",
+            "risk_level": "low",
+            "advice": "Generally harmless. Can be removed for cosmetic reasons if desired."
+        },
+        {
+            "id": 3,
+            "code": "df",
+            "name": "Dermatofibroma",
+            "description": "Harmless, firm bumps that are usually brown or reddish-brown.",
+            "risk_level": "low",
+            "advice": "Typically harmless and does not require treatment unless bothersome."
+        },
+        {
+            "id": 4,
+            "code": "mel",
+            "name": "Melanoma",
+            "description": "Most serious type of skin cancer. Can develop from moles or appear as new dark spots.",
+            "risk_level": "high",
+            "advice": "URGENT: Please consult a dermatologist as soon as possible. Early detection is critical."
+        },
+        {
+            "id": 5,
+            "code": "nv",
+            "name": "Melanocytic Nevi",
+            "description": "Common moles. Clusters of melanocytes that are usually harmless.",
+            "risk_level": "low",
+            "advice": "Monitor for changes in size, shape, or color. Regular skin checks recommended."
+        },
+        {
+            "id": 6,
+            "code": "vasc",
+            "name": "Vascular Lesions",
+            "description": "Blood vessel abnormalities including cherry angiomas, angiokeratomas, and pyogenic granulomas.",
+            "risk_level": "low",
+            "advice": "Usually harmless. Can be treated for cosmetic reasons if desired."
+        }
+    ],
+    "dataset": "HAM10000",
+    "total_classes": 7,
+    "version": "1.0.0"
+}
